@@ -10,4 +10,4 @@ Open `index.html` directly in a browser, or serve the folder:
 python3 -m http.server 4173
 ```
 
-Then visit `http://localhost:4173`.
+Then visit `index.html`.
