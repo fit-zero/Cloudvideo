@@ -3,90 +3,27 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#09090b" />
-    <title>CloudVideo</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2309090b' stroke='%23fff' stroke-width='3'/%3E%3Cpath d='M27 20l20 12-20 12z' fill='%23ff5a36'/%3E%3C/svg%3E" />
-    <link rel="stylesheet" href="./styles.css" />
+    <title>KlangVault — ระบบคลาวด์ฝากวิดีโอและสตรีมมิง ABR</title>
+    <meta
+      name="description"
+      content="ระบบคลาวด์ฝากไฟล์วิดีโอเท่านั้น แปลงไฟล์อัตโนมัติ 4 ระดับ (360p-1080p) สตรีมมิงแบบ Adaptive Bitrate (ABR) และควบคุมสิทธิ์การแชร์ปลอดภัย"
+    />
+    <meta property="og:title" content="KlangVault — ระบบคลาวด์ฝากวิดีโอและสตรีมมิง ABR" />
+    <meta
+      property="og:description"
+      content="ระบบคลาวด์ฝากไฟล์วิดีโอเท่านั้น แปลงไฟล์อัตโนมัติ 4 ระดับ (360p-1080p) สตรีมมิงแบบ Adaptive Bitrate (ABR) และควบคุมสิทธิ์การแชร์ปลอดภัย"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Thai:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body>
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="CloudVideo home">
-        <span class="brand-mark" aria-hidden="true"><span></span></span>
-        <span>Cloud<span>Video</span></span>
-      </a>
-
-      <nav class="nav-links" aria-label="Main navigation">
-        <button class="nav-link active" data-category="all">Discover</button>
-        <button class="nav-link" data-category="popular">Popular</button>
-        <button class="nav-link" data-category="following">Following</button>
-      </nav>
-
-      <div class="header-actions">
-        <label class="search" for="searchInput">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg>
-          <input id="searchInput" type="search" placeholder="Search videos" autocomplete="off" />
-        </label>
-        <button class="upload-button" id="uploadButton">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5 5 5M5 20h14"/></svg>
-          Upload
-        </button>
-      </div>
-    </header>
-
-    <main>
-      <section class="hero" aria-labelledby="heroTitle">
-        <div class="hero-copy">
-          <p class="eyebrow">CURATED FOR YOU</p>
-          <h1 id="heroTitle">Watch the world.<br /><em>Frame by frame.</em></h1>
-          <p class="hero-description">Discover stories from creators around the world.</p>
-        </div>
-        <button class="hero-play" id="heroPlay" aria-label="Play featured video">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 7 8 5-8 5V7Z"/></svg>
-        </button>
-      </section>
-
-      <section class="content-section" aria-labelledby="trendingTitle">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">WHAT'S HOT</p>
-            <h2 id="trendingTitle">Trending now</h2>
-          </div>
-          <button class="view-all" id="viewAll">View all <span>→</span></button>
-        </div>
-        <div class="video-grid" id="videoGrid"></div>
-        <p class="empty-state" id="emptyState" hidden>No videos found.</p>
-      </section>
-    </main>
-
-    <dialog class="player-dialog" id="playerDialog">
-      <button class="dialog-close" id="closeDialog" aria-label="Close player">×</button>
-      <div class="player-shell" id="playerShell"></div>
-    </dialog>
-
-    <dialog class="upload-dialog" id="uploadDialog">
-      <form id="uploadForm">
-        <div class="upload-heading">
-          <div>
-            <p class="eyebrow">NEW UPLOAD</p>
-            <h2>Add a video</h2>
-          </div>
-          <button type="button" class="dialog-close static" id="closeUpload" aria-label="Close">×</button>
-        </div>
-        <label>Video title<input name="title" required placeholder="My amazing video" /></label>
-        <label>Creator<input name="creator" required placeholder="Creator name" /></label>
-        <label>Category
-          <select name="category">
-            <option value="travel">Travel</option>
-            <option value="nature">Nature</option>
-            <option value="music">Music</option>
-            <option value="design">Design</option>
-          </select>
-        </label>
-        <label>Video URL <span>(optional)</span><input name="url" type="url" placeholder="https://..." /></label>
-        <button class="submit-upload" type="submit">Add to library</button>
-      </form>
-    </dialog>
-
-    <script src="./app.js"></script>
+  <body class="bg-slate-50 text-slate-900 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

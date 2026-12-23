@@ -1,0 +1,4445 @@
+{
+  "videos": {
+    "vid_aerial_chiangmai": {
+      "videoId": "vid_aerial_chiangmai",
+      "ownerId": "demo_creator",
+      "title": "สารคดีมุมสูงหุบเขาและแม่น้ำยามเช้า (4K Master)",
+      "originalFileName": "chiangmai_valley_drone_master.mp4",
+      "mimeType": "video/mp4",
+      "extension": ".mp4",
+      "originalSizeBytes": 6974874,
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "thumbnailUrl": "/src/assets/images/thumb_mountain_aerial_1797587806763.jpg",
+      "transcodeStatus": "completed",
+      "overallProgress": 100,
+      "visibility": "public",
+      "shareId": "shr_aerial_chiangmai",
+      "renditions": {
+        "360p": {
+          "tier": "360p",
+          "videoId": "vid_aerial_chiangmai",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 437,
+          "fileSizeBytes": 444736,
+          "width": 640,
+          "height": 360,
+          "streamUrl": "/api/stream/vid_aerial_chiangmai/360p",
+          "updatedAtMs": 1797591307008
+        },
+        "480p": {
+          "tier": "480p",
+          "videoId": "vid_aerial_chiangmai",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 842,
+          "fileSizeBytes": 850143,
+          "width": 854,
+          "height": 480,
+          "streamUrl": "/api/stream/vid_aerial_chiangmai/480p",
+          "updatedAtMs": 1797591307140
+        },
+        "720p": {
+          "tier": "720p",
+          "videoId": "vid_aerial_chiangmai",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 1791,
+          "fileSizeBytes": 1799233,
+          "width": 1280,
+          "height": 720,
+          "streamUrl": "/api/stream/vid_aerial_chiangmai/720p",
+          "updatedAtMs": 1797591307266
+        },
+        "1080p": {
+          "tier": "1080p",
+          "videoId": "vid_aerial_chiangmai",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 3479,
+          "fileSizeBytes": 3487437,
+          "width": 1920,
+          "height": 1080,
+          "streamUrl": "/api/stream/vid_aerial_chiangmai/1080p",
+          "updatedAtMs": 1797591307405
+        }
+      },
+      "createdAtMs": 1797584627236,
+      "updatedAtMs": 1797591307406
+    },
+    "vid_color_suite_reel": {
+      "videoId": "vid_color_suite_reel",
+      "ownerId": "demo_creator",
+      "title": "เบื้องหลังการเกรดสีภาพยนตร์ห้องตัดต่อสตูดิโอ",
+      "originalFileName": "studio_color_grading_session.mov",
+      "mimeType": "video/quicktime",
+      "extension": ".mov",
+      "originalSizeBytes": 8330034,
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "thumbnailUrl": "/src/assets/images/thumb_studio_color_grade_1797587809398.jpg",
+      "transcodeStatus": "completed",
+      "overallProgress": 100,
+      "visibility": "unlisted",
+      "shareId": "shr_color_suite_reel",
+      "renditions": {
+        "360p": {
+          "tier": "360p",
+          "videoId": "vid_color_suite_reel",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 488,
+          "fileSizeBytes": 496076,
+          "width": 640,
+          "height": 360,
+          "streamUrl": "/api/stream/vid_color_suite_reel/360p",
+          "updatedAtMs": 1797591307533
+        },
+        "480p": {
+          "tier": "480p",
+          "videoId": "vid_color_suite_reel",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 921,
+          "fileSizeBytes": 929040,
+          "width": 854,
+          "height": 480,
+          "streamUrl": "/api/stream/vid_color_suite_reel/480p",
+          "updatedAtMs": 1797591307668
+        },
+        "720p": {
+          "tier": "720p",
+          "videoId": "vid_color_suite_reel",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 1988,
+          "fileSizeBytes": 1996546,
+          "width": 1280,
+          "height": 720,
+          "streamUrl": "/api/stream/vid_color_suite_reel/720p",
+          "updatedAtMs": 1797591307794
+        },
+        "1080p": {
+          "tier": "1080p",
+          "videoId": "vid_color_suite_reel",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 4157,
+          "fileSizeBytes": 4165017,
+          "width": 1920,
+          "height": 1080,
+          "streamUrl": "/api/stream/vid_color_suite_reel/1080p",
+          "updatedAtMs": 1797591307929
+        }
+      },
+      "createdAtMs": 1797584640566,
+      "updatedAtMs": 1797591307929
+    },
+    "vid_bangkok_expressway": {
+      "videoId": "vid_bangkok_expressway",
+      "ownerId": "demo_creator",
+      "title": "ไทม์แลปส์ทางด่วนกรุงเทพฯ ช่วงพลบค่ำ",
+      "originalFileName": "bangkok_dusk_timelapse_hdr.mkv",
+      "mimeType": "video/x-matroska",
+      "extension": ".mkv",
+      "originalSizeBytes": 6335616,
+      "durationSec": 8,
+      "width": 1920,
+      "height": 1080,
+      "thumbnailUrl": "/src/assets/images/thumb_night_city_timelapse_1797587809315.jpg",
+      "transcodeStatus": "completed",
+      "overallProgress": 100,
+      "visibility": "restricted",
+      "shareId": "shr_bangkok_expressway",
+      "renditions": {
+        "360p": {
+          "tier": "360p",
+          "videoId": "vid_bangkok_expressway",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 349,
+          "fileSizeBytes": 357103,
+          "width": 640,
+          "height": 360,
+          "streamUrl": "/api/stream/vid_bangkok_expressway/360p",
+          "updatedAtMs": 1797591308060
+        },
+        "480p": {
+          "tier": "480p",
+          "videoId": "vid_bangkok_expressway",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 673,
+          "fileSizeBytes": 680746,
+          "width": 854,
+          "height": 480,
+          "streamUrl": "/api/stream/vid_bangkok_expressway/480p",
+          "updatedAtMs": 1797591308188
+        },
+        "720p": {
+          "tier": "720p",
+          "videoId": "vid_bangkok_expressway",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 1486,
+          "fileSizeBytes": 1494244,
+          "width": 1280,
+          "height": 720,
+          "streamUrl": "/api/stream/vid_bangkok_expressway/720p",
+          "updatedAtMs": 1797591308315
+        },
+        "1080p": {
+          "tier": "1080p",
+          "videoId": "vid_bangkok_expressway",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 3160,
+          "fileSizeBytes": 3167808,
+          "width": 1920,
+          "height": 1080,
+          "streamUrl": "/api/stream/vid_bangkok_expressway/1080p",
+          "updatedAtMs": 1797591308452
+        }
+      },
+      "createdAtMs": 1797584655321,
+      "updatedAtMs": 1797591308452
+    },
+    "vid_a36a26572384": {
+      "videoId": "vid_a36a26572384",
+      "ownerId": "demo_creator",
+      "title": "วิดีโอทดสอบคิวแปลงไฟล์ 4 ระดับ (360p-1080p)",
+      "originalFileName": "vid_a36a26572384.mp4",
+      "mimeType": "video/mp4",
+      "extension": ".mp4",
+      "originalSizeBytes": 2782259,
+      "durationSec": 6,
+      "width": 1920,
+      "height": 1080,
+      "thumbnailUrl": "/src/assets/images/thumb_mountain_aerial_1797587806763.jpg",
+      "transcodeStatus": "completed",
+      "overallProgress": 100,
+      "visibility": "private",
+      "shareId": "shr_4bde426327f1",
+      "renditions": {
+        "360p": {
+          "tier": "360p",
+          "videoId": "vid_a36a26572384",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 424,
+          "fileSizeBytes": 324633,
+          "width": 640,
+          "height": 360,
+          "streamUrl": "/api/stream/vid_a36a26572384/360p",
+          "updatedAtMs": 1797588391225
+        },
+        "480p": {
+          "tier": "480p",
+          "videoId": "vid_a36a26572384",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 799,
+          "fileSizeBytes": 605973,
+          "width": 854,
+          "height": 480,
+          "streamUrl": "/api/stream/vid_a36a26572384/480p",
+          "updatedAtMs": 1797588392432
+        },
+        "720p": {
+          "tier": "720p",
+          "videoId": "vid_a36a26572384",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 1720,
+          "fileSizeBytes": 1296440,
+          "width": 1280,
+          "height": 720,
+          "streamUrl": "/api/stream/vid_a36a26572384/720p",
+          "updatedAtMs": 1797588394121
+        },
+        "1080p": {
+          "tier": "1080p",
+          "videoId": "vid_a36a26572384",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 3335,
+          "fileSizeBytes": 2507712,
+          "width": 1920,
+          "height": 1080,
+          "streamUrl": "/api/stream/vid_a36a26572384/1080p",
+          "updatedAtMs": 1797588395747
+        }
+      },
+      "createdAtMs": 1797588390226,
+      "updatedAtMs": 1797588395747
+    },
+    "vid_48b1df148418": {
+      "videoId": "vid_48b1df148418",
+      "ownerId": "demo_creator",
+      "title": "วิดีโอนำเข้าจาก URL ระยะไกล (CDN Stream)",
+      "originalFileName": "remote_stream_ingest.mp4",
+      "mimeType": "video/mp4",
+      "extension": ".mp4",
+      "originalSizeBytes": 2284725,
+      "durationSec": 6,
+      "width": 1920,
+      "height": 1080,
+      "thumbnailUrl": "/src/assets/images/thumb_night_city_timelapse_1797587809315.jpg",
+      "transcodeStatus": "completed",
+      "overallProgress": 100,
+      "visibility": "private",
+      "shareId": "shr_6374686ef162",
+      "sourceUrl": "https://cdn.klangvault.demo/streams/bangkok-master.m3u8",
+      "viewCount": 0,
+      "renditions": {
+        "360p": {
+          "tier": "360p",
+          "videoId": "vid_48b1df148418",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 383,
+          "fileSizeBytes": 293455,
+          "width": 640,
+          "height": 360,
+          "streamUrl": "/api/stream/vid_48b1df148418/360p",
+          "updatedAtMs": 1797589561801
+        },
+        "480p": {
+          "tier": "480p",
+          "videoId": "vid_48b1df148418",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 693,
+          "fileSizeBytes": 525903,
+          "width": 854,
+          "height": 480,
+          "streamUrl": "/api/stream/vid_48b1df148418/480p",
+          "updatedAtMs": 1797589562889
+        },
+        "720p": {
+          "tier": "720p",
+          "videoId": "vid_48b1df148418",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 1492,
+          "fileSizeBytes": 1125387,
+          "width": 1280,
+          "height": 720,
+          "streamUrl": "/api/stream/vid_48b1df148418/720p",
+          "updatedAtMs": 1797589564041
+        },
+        "1080p": {
+          "tier": "1080p",
+          "videoId": "vid_48b1df148418",
+          "ownerId": "demo_creator",
+          "status": "completed",
+          "progress": 100,
+          "bitrateKbps": 3078,
+          "fileSizeBytes": 2314692,
+          "width": 1920,
+          "height": 1080,
+          "streamUrl": "/api/stream/vid_48b1df148418/1080p",
+          "updatedAtMs": 1797589565242
+        }
+      },
+      "createdAtMs": 1797589560306,
+      "updatedAtMs": 1797589565242
+    }
+  },
+  "shares": {
+    "shr_aerial_chiangmai": {
+      "shareId": "shr_aerial_chiangmai",
+      "videoId": "vid_aerial_chiangmai",
+      "ownerId": "demo_creator",
+      "visibility": "public",
+      "hasPassword": false,
+      "expiresAtMs": 0,
+      "allowedEmails": [],
+      "createdAtMs": 1797584627236,
+      "updatedAtMs": 1797588227236
+    },
+    "shr_color_suite_reel": {
+      "shareId": "shr_color_suite_reel",
+      "videoId": "vid_color_suite_reel",
+      "ownerId": "demo_creator",
+      "visibility": "unlisted",
+      "hasPassword": true,
+      "passwordHash": "12db1a3dfa1d1a739368a3448fa7a4d3:f481555b28145b20a901132cd68759f76050652b265b18dc6d33323f66f8c96a",
+      "expiresAtMs": 0,
+      "allowedEmails": [],
+      "createdAtMs": 1797584640566,
+      "updatedAtMs": 1797588240566
+    },
+    "shr_bangkok_expressway": {
+      "shareId": "shr_bangkok_expressway",
+      "videoId": "vid_bangkok_expressway",
+      "ownerId": "demo_creator",
+      "visibility": "restricted",
+      "hasPassword": false,
+      "expiresAtMs": 0,
+      "allowedEmails": [
+        "fittree.v3@gmail.com",
+        "editor@klangvault.studio"
+      ],
+      "createdAtMs": 1797584655321,
+      "updatedAtMs": 1797588255321
+    },
+    "shr_4bde426327f1": {
+      "shareId": "shr_4bde426327f1",
+      "videoId": "vid_a36a26572384",
+      "ownerId": "demo_creator",
+      "visibility": "private",
+      "hasPassword": false,
+      "expiresAtMs": 0,
+      "allowedEmails": [],
+      "createdAtMs": 1797588390226,
+      "updatedAtMs": 1797588390226
+    },
+    "shr_6374686ef162": {
+      "shareId": "shr_6374686ef162",
+      "videoId": "vid_48b1df148418",
+      "ownerId": "demo_creator",
+      "visibility": "private",
+      "hasPassword": false,
+      "expiresAtMs": 0,
+      "allowedEmails": [],
+      "createdAtMs": 1797589560306,
+      "updatedAtMs": 1797589560306
+    }
+  },
+  "viewEvents": [
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797071020801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797071019801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071018801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071017801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797071016801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797071015801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797071014801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071013801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071012801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797071011801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797071010801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797071009801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797071008801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797071007801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797071006801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797071005801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797071004801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797071003801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797157420801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157419801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157418801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797157417801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797157416801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797157415801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157414801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157413801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797157412801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797157411801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797157410801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157409801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157408801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797157407801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797157406801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797157405801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157404801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157403801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797157402801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797157401801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797157400801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157399801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157398801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797157397801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243820801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243819801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797243818801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243817801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243816801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243815801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243814801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797243813801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243812801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243811801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243810801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243809801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797243808801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243807801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243806801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243805801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243804801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797243803801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243802801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243801801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243800801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243799801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797243798801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797243797801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797243796801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243795801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243794801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797243793801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797243792801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797243791801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243790801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330220801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330219801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330218801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330217801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330216801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330215801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330214801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330213801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330212801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330211801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330210801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330209801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330208801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330207801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330206801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330205801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330204801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330203801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330202801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330201801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330200801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797330199801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797330198801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797330197801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330196801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330195801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797330194801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797330193801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797330192801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416620801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416619801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416618801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416617801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416616801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416615801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416614801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416613801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416612801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416611801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416610801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416609801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416608801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416607801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416606801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416605801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416604801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416603801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416602801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416601801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416600801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416599801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416598801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416597801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416596801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416595801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416594801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416593801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416592801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416591801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797416590801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797416589801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797416588801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416587801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416586801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797416585801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797416584801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797416583801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416582801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416581801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797416580801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797416579801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797416578801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416577801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503020801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503019801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503018801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503017801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503016801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503015801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503014801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503013801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503012801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503011801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503010801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503009801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503008801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503007801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503006801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503005801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503004801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503003801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503002801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503001801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503000801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797502999801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797502998801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797502997801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797502996801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797502995801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797502994801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797502993801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797502992801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797502991801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797502990801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797502989801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797502988801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797502987801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797502986801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502985801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502984801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502983801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502982801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797502981801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502980801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502979801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502978801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502977801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797502976801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502975801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502974801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502973801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502972801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797502971801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502970801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502969801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589420801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589419801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589418801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589417801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589416801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589415801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589414801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589413801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589412801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589411801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589410801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589409801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589408801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589407801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589406801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589405801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589404801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589403801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589402801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589401801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589400801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589399801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589398801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589397801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589396801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589395801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589394801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589393801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589392801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589391801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589390801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589389801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589388801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589387801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589386801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589385801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589384801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589383801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589382801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589381801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589380801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589379801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589378801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589377801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589376801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589375801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589374801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589373801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589372801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589371801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589370801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589369801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589368801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589367801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589366801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589365801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589364801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589363801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589362801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589361801
+    },
+    {
+      "videoId": "vid_aerial_chiangmai",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589360801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797071020801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071019801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071018801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797071017801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797071016801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071015801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071014801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797071013801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797071012801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797071011801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797071010801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797071009801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157420801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157419801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797157418801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797157417801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157416801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157415801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797157414801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797157413801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157412801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157411801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797157410801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797157409801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157408801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157407801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797157406801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797157405801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243820801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797243819801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243818801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243817801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243816801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797243815801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243814801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243813801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243812801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797243811801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797243810801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243809801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243808801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797243807801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797243806801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243805801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243804801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797243803801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797243802801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330220801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330219801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330218801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330217801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330216801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330215801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330214801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330213801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330212801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330211801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330210801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330209801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330208801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797330207801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330206801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330205801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797330204801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797330203801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330202801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330201801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797330200801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797330199801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330198801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330197801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797330196801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416620801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416619801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416618801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416617801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416616801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416615801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416614801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416613801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416612801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416611801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416610801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416609801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797416608801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416607801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416606801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797416605801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797416604801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416603801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416602801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797416601801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797416600801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416599801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503020801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503019801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503018801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503017801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503016801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503015801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503014801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503013801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503012801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503011801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503010801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503009801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503008801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503007801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503006801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797503005801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503004801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797503003801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797503002801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797503001801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797503000801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502999801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797502998801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502997801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502996801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502995801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797502994801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797502993801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502992801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502991801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589420801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589419801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589418801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589417801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589416801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589415801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589414801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589413801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589412801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589411801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589410801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589409801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589408801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589407801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589406801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589405801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589404801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589403801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "1080p",
+      "timestampMs": 1797589402801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589401801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589400801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589399801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589398801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589397801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589396801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589395801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589394801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589393801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589392801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589391801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589390801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589389801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589388801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589387801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "1080p",
+      "timestampMs": 1797589386801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589385801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589384801
+    },
+    {
+      "videoId": "vid_color_suite_reel",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589383801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071020801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797071019801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797071018801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-12",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797071017801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797071016801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797071015801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797071014801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797071013801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-12",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797071012801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157420801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797157419801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797157418801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157417801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797157416801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797157415801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797157414801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157413801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157412801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797157411801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797157410801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157409801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797157408801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-13",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797157407801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797243820801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797243819801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243818801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797243817801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797243816801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797243815801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243814801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243813801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797243812801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797243811801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243810801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243809801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797243808801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797243807801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-14",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797243806801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797330220801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330219801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330218801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330217801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797330216801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330215801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797330214801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797330213801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797330212801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330211801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330210801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797330209801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797330208801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330207801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330206801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797330205801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797330204801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-15",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797330203801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416620801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416619801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416618801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797416617801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416616801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416615801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416614801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797416613801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416612801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797416611801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797416610801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797416609801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416608801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416607801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797416606801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797416605801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416604801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416603801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797416602801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797416601801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416600801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416599801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797416598801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797416597801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416596801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-16",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797416595801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503020801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503019801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797503018801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503017801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503016801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503015801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797503014801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503013801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503012801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797503011801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797503010801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797503009801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797503008801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797503007801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797503006801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797503005801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797503004801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797503003801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797503002801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797503001801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797503000801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797502999801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797502998801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502997801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502996801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797502995801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797502994801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502993801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-17",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797502992801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589420801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797589419801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589418801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589417801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589416801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797589415801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589414801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589413801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589412801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797589411801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589410801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "720p",
+      "timestampMs": 1797589409801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "480p",
+      "timestampMs": 1797589408801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "share",
+      "tier": "360p",
+      "timestampMs": 1797589407801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589406801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589405801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589404801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797589403801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589402801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589401801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589400801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797589399801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589398801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589397801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589396801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797589395801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589394801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589393801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589392801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797589391801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589390801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589389801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "480p",
+      "timestampMs": 1797589388801
+    },
+    {
+      "videoId": "vid_bangkok_expressway",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "360p",
+      "timestampMs": 1797589387801
+    },
+    {
+      "videoId": "vid_a36a26572384",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589468027
+    },
+    {
+      "videoId": "vid_a36a26572384",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589507887
+    },
+    {
+      "videoId": "vid_a36a26572384",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589543525
+    },
+    {
+      "videoId": "vid_48b1df148418",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797589592603
+    },
+    {
+      "videoId": "vid_48b1df148418",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797591053873
+    },
+    {
+      "videoId": "vid_a36a26572384",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797591320595
+    },
+    {
+      "videoId": "vid_a36a26572384",
+      "date": "2026-12-18",
+      "source": "direct",
+      "tier": "720p",
+      "timestampMs": 1797591336117
+    }
+  ]
+}

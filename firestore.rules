@@ -1,0 +1,349 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Shared Hardened Primitives ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    // --- Validation Blueprints ---
+    function isValidUserProfile(data) {
+      return data.keys().hasAll([
+          'uid',
+          'displayName',
+          'email',
+          'defaultAbrMode',
+          'defaultVisibility',
+          'autoTranscode',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'displayName',
+          'email',
+          'photoUrl',
+          'defaultAbrMode',
+          'defaultVisibility',
+          'autoTranscode',
+          'createdAt',
+          'updatedAt'
+        ])
+        && isValidId(data.uid)
+        && data.uid == request.auth.uid
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 100
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 200
+        && (!data.keys().hasAny(['photoUrl']) || (data.photoUrl is string && data.photoUrl.size() <= 500))
+        && data.defaultAbrMode in ['auto', '1080p', '720p', '480p', '360p']
+        && data.defaultVisibility in ['private', 'unlisted', 'restricted', 'public']
+        && data.autoTranscode is bool
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidVideoAsset(data) {
+      return data.keys().hasAll([
+          'videoId',
+          'ownerId',
+          'title',
+          'originalFileName',
+          'mimeType',
+          'extension',
+          'originalSizeBytes',
+          'durationSec',
+          'width',
+          'height',
+          'transcodeStatus',
+          'overallProgress',
+          'visibility',
+          'shareId',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'videoId',
+          'ownerId',
+          'title',
+          'originalFileName',
+          'mimeType',
+          'extension',
+          'originalSizeBytes',
+          'durationSec',
+          'width',
+          'height',
+          'transcodeStatus',
+          'overallProgress',
+          'visibility',
+          'shareId',
+          'createdAt',
+          'updatedAt'
+        ])
+        && isValidId(data.videoId)
+        && isValidId(data.ownerId)
+        && isValidId(data.shareId)
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 160
+        && data.originalFileName is string && data.originalFileName.size() >= 1 && data.originalFileName.size() <= 255
+        && data.mimeType is string && data.mimeType.size() >= 6 && data.mimeType.size() <= 64
+        && data.mimeType.matches('^video\\/[a-zA-Z0-9.+\\-]+$')
+        && data.extension is string && data.extension.size() >= 2 && data.extension.size() <= 16
+        && data.extension.matches('^\\.[a-z0-9]+$')
+        && (data.originalSizeBytes is int || data.originalSizeBytes is float) && data.originalSizeBytes > 0
+        && (data.durationSec is int || data.durationSec is float) && data.durationSec >= 0
+        && (data.width is int || data.width is float) && data.width >= 0
+        && (data.height is int || data.height is float) && data.height >= 0
+        && data.transcodeStatus in ['queued', 'processing', 'completed', 'failed']
+        && (data.overallProgress is int || data.overallProgress is float)
+        && data.overallProgress >= 0 && data.overallProgress <= 100
+        && data.visibility in ['private', 'unlisted', 'restricted', 'public']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidRendition(data) {
+      return data.keys().hasAll([
+          'tier',
+          'videoId',
+          'ownerId',
+          'status',
+          'progress',
+          'bitrateKbps',
+          'fileSizeBytes',
+          'width',
+          'height',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'tier',
+          'videoId',
+          'ownerId',
+          'status',
+          'progress',
+          'bitrateKbps',
+          'fileSizeBytes',
+          'width',
+          'height',
+          'updatedAt'
+        ])
+        && data.tier in ['360p', '480p', '720p', '1080p']
+        && isValidId(data.videoId)
+        && isValidId(data.ownerId)
+        && data.status in ['queued', 'processing', 'completed', 'failed']
+        && (data.progress is int || data.progress is float) && data.progress >= 0 && data.progress <= 100
+        && (data.bitrateKbps is int || data.bitrateKbps is float) && data.bitrateKbps >= 0
+        && (data.fileSizeBytes is int || data.fileSizeBytes is float) && data.fileSizeBytes >= 0
+        && (data.width is int || data.width is float) && data.width >= 0
+        && (data.height is int || data.height is float) && data.height >= 0
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidSharePolicy(data) {
+      return data.keys().hasAll([
+          'shareId',
+          'videoId',
+          'ownerId',
+          'visibility',
+          'hasPassword',
+          'expiresAtMs',
+          'allowedEmails',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'shareId',
+          'videoId',
+          'ownerId',
+          'visibility',
+          'hasPassword',
+          'expiresAtMs',
+          'allowedEmails',
+          'createdAt',
+          'updatedAt'
+        ])
+        && isValidId(data.shareId)
+        && isValidId(data.videoId)
+        && isValidId(data.ownerId)
+        && data.visibility in ['private', 'unlisted', 'restricted', 'public']
+        && data.hasPassword is bool
+        && (data.expiresAtMs is int || data.expiresAtMs is float) && data.expiresAtMs >= 0
+        && data.allowedEmails is list
+        && data.allowedEmails.size() <= 20
+        && (data.allowedEmails.size() == 0 || (data.visibility == 'restricted' && data.allowedEmails[0] is string && data.allowedEmails[0].size() <= 200))
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    // --- Collection Rules ---
+
+    // 1. User Remote Profiles (PII Isolated to Owner Only)
+    match /users/{userId} {
+      allow get: if isSignedIn() && isValidId(userId) && request.auth.uid == userId;
+      allow list: if false;
+      allow create: if isVerifiedUser()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidUserProfile(incoming())
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser()
+        && isValidId(userId)
+        && request.auth.uid == userId
+        && isValidUserProfile(incoming())
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName',
+          'photoUrl',
+          'defaultAbrMode',
+          'defaultVisibility',
+          'autoTranscode',
+          'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+
+    // 2. Video Assets & 4-Tier Renditions
+    match /videos/{videoId} {
+      allow get: if isValidId(videoId) && (
+        (isSignedIn() && existing().ownerId == request.auth.uid)
+        || existing().visibility in ['public', 'unlisted']
+      );
+      allow list: if isSignedIn() && existing().ownerId == request.auth.uid;
+      allow create: if isVerifiedUser()
+        && isValidId(videoId)
+        && isValidVideoAsset(incoming())
+        && incoming().videoId == videoId
+        && incoming().ownerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isVerifiedUser()
+        && isValidId(videoId)
+        && isValidVideoAsset(incoming())
+        && existing().ownerId == request.auth.uid
+        && incoming().ownerId == existing().ownerId
+        && incoming().videoId == existing().videoId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          // Action A: Update transcode progress while not yet completed
+          (existing().transcodeStatus != 'completed'
+            && incoming().diff(existing()).affectedKeys().hasOnly(['transcodeStatus', 'overallProgress', 'durationSec', 'width', 'height', 'updatedAt']))
+          ||
+          // Action B: Owner edits title or sharing visibility
+          (incoming().diff(existing()).affectedKeys().hasOnly(['title', 'visibility', 'updatedAt']))
+        );
+      allow delete: if isVerifiedUser()
+        && isValidId(videoId)
+        && existing().ownerId == request.auth.uid;
+
+      // 4-Tier Renditions Subcollection (Master Gate checks parent /videos/{videoId})
+      match /renditions/{tier} {
+        allow get: if isValidId(videoId) && isValidId(tier) && (
+          (isSignedIn() && get(/databases/$(database)/documents/videos/$(videoId)).data.ownerId == request.auth.uid)
+          || get(/databases/$(database)/documents/videos/$(videoId)).data.visibility in ['public', 'unlisted']
+        );
+        allow list: if isValidId(videoId) && (
+          (isSignedIn() && get(/databases/$(database)/documents/videos/$(videoId)).data.ownerId == request.auth.uid)
+          || get(/databases/$(database)/documents/videos/$(videoId)).data.visibility in ['public', 'unlisted']
+        );
+        allow create: if isVerifiedUser()
+          && isValidId(videoId)
+          && isValidId(tier)
+          && isValidRendition(incoming())
+          && incoming().tier == tier
+          && incoming().videoId == videoId
+          && incoming().ownerId == request.auth.uid
+          && incoming().updatedAt == request.time
+          && exists(/databases/$(database)/documents/videos/$(videoId))
+          && get(/databases/$(database)/documents/videos/$(videoId)).data.ownerId == request.auth.uid;
+        allow update: if isVerifiedUser()
+          && isValidId(videoId)
+          && isValidId(tier)
+          && isValidRendition(incoming())
+          && existing().status != 'completed'
+          && existing().ownerId == request.auth.uid
+          && incoming().ownerId == existing().ownerId
+          && incoming().videoId == existing().videoId
+          && incoming().tier == existing().tier
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly([
+            'status',
+            'progress',
+            'bitrateKbps',
+            'fileSizeBytes',
+            'width',
+            'height',
+            'updatedAt'
+          ])
+          && get(/databases/$(database)/documents/videos/$(videoId)).data.ownerId == request.auth.uid;
+        allow delete: if isVerifiedUser()
+          && isValidId(videoId)
+          && isValidId(tier)
+          && get(/databases/$(database)/documents/videos/$(videoId)).data.ownerId == request.auth.uid;
+      }
+    }
+
+    // 3. Share Access Policies
+    match /shares/{shareId} {
+      allow get: if isValidId(shareId) && (
+        existing().visibility in ['public', 'unlisted']
+        || (isSignedIn() && existing().ownerId == request.auth.uid)
+        || (
+          isVerifiedUser()
+          && existing().visibility == 'restricted'
+          && request.auth.token.email in existing().allowedEmails
+        )
+      );
+      allow list: if isSignedIn() && existing().ownerId == request.auth.uid;
+      allow create: if isVerifiedUser()
+        && isValidId(shareId)
+        && isValidSharePolicy(incoming())
+        && incoming().shareId == shareId
+        && incoming().ownerId == request.auth.uid
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && exists(/databases/$(database)/documents/videos/$(incoming().videoId))
+        && get(/databases/$(database)/documents/videos/$(incoming().videoId)).data.ownerId == request.auth.uid;
+      allow update: if isVerifiedUser()
+        && isValidId(shareId)
+        && isValidSharePolicy(incoming())
+        && existing().ownerId == request.auth.uid
+        && incoming().ownerId == existing().ownerId
+        && incoming().shareId == existing().shareId
+        && incoming().videoId == existing().videoId
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'visibility',
+          'hasPassword',
+          'expiresAtMs',
+          'allowedEmails',
+          'updatedAt'
+        ]);
+      allow delete: if isVerifiedUser()
+        && isValidId(shareId)
+        && existing().ownerId == request.auth.uid;
+    }
+  }
+}

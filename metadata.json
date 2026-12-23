@@ -1,0 +1,6 @@
+{
+  "name": "KlangVault",
+  "description": "ระบบคลาวด์ฝากไฟล์วิดีโอส่วนตัว แปลงไฟล์ 4 ระดับอัตโนมัติ สตรีมมิงแบบ Adaptive Bitrate (ABR) และจัดการสิทธิ์การแชร์ที่ปลอดภัย",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

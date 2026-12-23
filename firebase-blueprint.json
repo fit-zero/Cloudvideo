@@ -1,0 +1,325 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Remote profile and playback preferences for an authenticated KlangVault user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the user."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100,
+          "description": "Creator display name."
+        },
+        "email": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 200,
+          "description": "Verified account email (PII)."
+        },
+        "photoUrl": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Profile avatar URL."
+        },
+        "defaultAbrMode": {
+          "type": "string",
+          "enum": ["auto", "1080p", "720p", "480p", "360p"],
+          "description": "Preferred initial ABR streaming mode."
+        },
+        "defaultVisibility": {
+          "type": "string",
+          "enum": ["private", "unlisted", "restricted", "public"],
+          "description": "Default visibility policy for newly uploaded videos."
+        },
+        "autoTranscode": {
+          "type": "boolean",
+          "description": "Automatically queue 4-tier background transcoding upon upload."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was last updated."
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "email",
+        "defaultAbrMode",
+        "defaultVisibility",
+        "autoTranscode",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "VideoAsset": {
+      "title": "VideoAsset",
+      "description": "Video-only vault item with metadata, 4-tier transcode summary, and visibility state.",
+      "type": "object",
+      "properties": {
+        "videoId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Unique video asset identifier."
+        },
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owner Firebase Auth UID."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160,
+          "description": "Human-readable video title."
+        },
+        "originalFileName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 255,
+          "description": "Original uploaded video filename."
+        },
+        "mimeType": {
+          "type": "string",
+          "minLength": 6,
+          "maxLength": 64,
+          "pattern": "^video\\/[a-zA-Z0-9.+\\-]+$",
+          "description": "Validated video/* MIME type."
+        },
+        "extension": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 16,
+          "pattern": "^\\.[a-z0-9]+$",
+          "description": "Validated video file extension."
+        },
+        "originalSizeBytes": {
+          "type": "number",
+          "description": "Original source file size in bytes."
+        },
+        "durationSec": {
+          "type": "number",
+          "description": "Video duration in seconds."
+        },
+        "width": {
+          "type": "number",
+          "description": "Source video width in pixels."
+        },
+        "height": {
+          "type": "number",
+          "description": "Source video height in pixels."
+        },
+        "transcodeStatus": {
+          "type": "string",
+          "enum": ["queued", "processing", "completed", "failed"],
+          "description": "Aggregate 4-tier background transcode status."
+        },
+        "overallProgress": {
+          "type": "number",
+          "description": "Overall transcode completion percentage (0-100)."
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["private", "unlisted", "restricted", "public"],
+          "description": "Current visibility mode."
+        },
+        "shareId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Linked share policy document ID."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last modification."
+        }
+      },
+      "required": [
+        "videoId",
+        "ownerId",
+        "title",
+        "originalFileName",
+        "mimeType",
+        "extension",
+        "originalSizeBytes",
+        "durationSec",
+        "width",
+        "height",
+        "transcodeStatus",
+        "overallProgress",
+        "visibility",
+        "shareId",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "VideoRendition": {
+      "title": "VideoRendition",
+      "description": "Per-tier (360p, 480p, 720p, 1080p) transcode progress, bitrate, and output size record.",
+      "type": "object",
+      "properties": {
+        "tier": {
+          "type": "string",
+          "enum": ["360p", "480p", "720p", "1080p"],
+          "description": "Rendition resolution tier."
+        },
+        "videoId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Parent video asset ID."
+        },
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Parent video owner UID."
+        },
+        "status": {
+          "type": "string",
+          "enum": ["queued", "processing", "completed", "failed"],
+          "description": "Tier transcode status."
+        },
+        "progress": {
+          "type": "number",
+          "description": "Tier completion percentage (0-100)."
+        },
+        "bitrateKbps": {
+          "type": "number",
+          "description": "Measured output bitrate in kbps."
+        },
+        "fileSizeBytes": {
+          "type": "number",
+          "description": "Measured output file size in bytes."
+        },
+        "width": {
+          "type": "number",
+          "description": "Output width in pixels."
+        },
+        "height": {
+          "type": "number",
+          "description": "Output height in pixels."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last update."
+        }
+      },
+      "required": [
+        "tier",
+        "videoId",
+        "ownerId",
+        "status",
+        "progress",
+        "bitrateKbps",
+        "fileSizeBytes",
+        "width",
+        "height",
+        "updatedAt"
+      ]
+    },
+    "SharePolicy": {
+      "title": "SharePolicy",
+      "description": "Access control policy for a shared video link including visibility, password requirement flag, expiration, and bounded email allowlist.",
+      "type": "object",
+      "properties": {
+        "shareId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Unique share policy ID."
+        },
+        "videoId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Target video asset ID."
+        },
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owner UID."
+        },
+        "visibility": {
+          "type": "string",
+          "enum": ["private", "unlisted", "restricted", "public"],
+          "description": "Share access mode."
+        },
+        "hasPassword": {
+          "type": "boolean",
+          "description": "Whether password verification is required before playback."
+        },
+        "expiresAtMs": {
+          "type": "number",
+          "description": "Unix epoch milliseconds when share expires (0 = never expires)."
+        },
+        "allowedEmails": {
+          "type": "array",
+          "maxLength": 20,
+          "description": "Bounded list of allowed account emails for restricted shares (max 20)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when share policy was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when share policy was updated."
+        }
+      },
+      "required": [
+        "shareId",
+        "videoId",
+        "ownerId",
+        "visibility",
+        "hasPassword",
+        "expiresAtMs",
+        "allowedEmails",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Private remote profile and playback defaults for each user (PII isolated to owner)."
+    },
+    "/videos/{videoId}": {
+      "schema": { "$ref": "#/entities/VideoAsset" },
+      "description": "Video-only vault catalog documents owned by creators."
+    },
+    "/videos/{videoId}/renditions/{tier}": {
+      "schema": { "$ref": "#/entities/VideoRendition" },
+      "description": "4-tier (360p, 480p, 720p, 1080p) transcode progress, bitrate, and output size subcollection."
+    },
+    "/shares/{shareId}": {
+      "schema": { "$ref": "#/entities/SharePolicy" },
+      "description": "Secure share policies governing link visibility, expiration, password flag, and restricted account allowlist."
+    }
+  }
+}
